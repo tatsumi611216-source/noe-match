@@ -169,6 +169,16 @@ a[style*="#7c2e42"]:hover{background:#5c2131!important}
 @media(max-width:600px){.tool-hero{min-height:190px}.tool-hero-inner{padding:18px 18px 16px}.hero-mark{width:44px;height:44px;margin-bottom:10px}}
 .result-head{background:linear-gradient(rgba(250,249,247,.9),rgba(250,249,247,.86)),url('../../images/lp/hands-touch.jpg') center/cover;padding:30px 24px 24px;text-align:center;border-bottom:1px solid var(--hair)}
 article a{overflow-wrap:anywhere;word-break:break-word}
+.rb-self{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:16px 18px;margin:0 0 18px}
+.rb-self h3{font-size:.98rem;margin:0 0 8px;font-weight:700;color:var(--ink);border:none;padding:0}
+.rb-self ol{margin:0;padding-left:1.3em;font-size:.88rem;line-height:1.85}
+.rb-self li{margin:0 0 4px}
+.rb-pr{border:1px solid var(--border);border-left:4px solid #7c2e42;border-radius:6px;padding:14px 16px;margin:0 0 22px;background:#fff}
+.rb-pr .rb-notice{font-size:.75rem;font-weight:700;color:var(--ink);margin:0 0 6px}
+.rb-pr .rb-h{font-weight:700;font-size:.95rem;margin:0 0 4px;color:var(--ink)}
+.rb-pr p{margin:0 0 10px;font-size:.85rem;line-height:1.8}
+.rb-pr .rb-btn{display:block;text-align:center;background:#7c2e42;color:#fff;font-weight:700;font-size:.85rem;padding:12px 10px;border-radius:2px;text-decoration:none}
+.rb-pr .rb-n{font-size:.72rem;color:#8a8f95;margin:10px 0 0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"潜在ガルガル度チェック診断","url":"https://www.noe-match.com/tools/garugaru-check/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"産後のガルガル期がどれくらい強く出そうかを、気質・体質・家族背景・環境の53問で事前に見積もる無料診断ツール。","publisher":{"@type":"Organization","name":"Noe結婚設計室","url":"https://www.noe-match.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://www.noe-match.com/"},{"@type":"ListItem","position":2,"name":"無料ツール","item":"https://www.noe-match.com/#tools"},{"@type":"ListItem","position":3,"name":"潜在ガルガル度チェック診断"}]}</script>
@@ -253,6 +263,17 @@ article a{overflow-wrap:anywhere;word-break:break-word}
 <h3>補足</h3>
 <p id="rNote" style="margin:0;font-size:.9rem"></p>
 </div>
+<div class="rb-self" data-rb="20261129">
+<h3>自分でできる整理（結果の読み方と次にやること）</h3>
+<ol><li>点数より、どの領域に当てはまりが多かったかを見ます。「腹ペコ・寝不足スイッチ」が多いなら睡眠と食事の確保、「縄張りセンサー」「静かなる圧」が多いなら、誰に何を任せるかの線引きが先です。</li><li>結果をパートナーに見せて、上のサバイバルガイドから二人でやることを1つだけ決めます。</li><li>出産前なら、産後に頼れる人と場所（実家・産後ケアなど）を今のうちに書き出しておきます。</li></ol>
+</div>
+<aside class="rb-pr" id="rbPr" data-rb="20261129">
+<p class="pr-notice" style="font-size:10px;color:#a0a4a9;border:none;padding:0;margin:4px 0 0;line-height:1.4">PR</p>
+<p class="rb-h">整理しても気持ちが片づかないときは</p>
+<p>家族や友人には話しにくいことを、利害のない第三者に聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。</p>
+<a class="rb-btn" id="aff-coconala-garugaru-bridge" href="https://px.a8.net/svt/ejp?a8mat=4B8BWW+FJNJQI+2PEO+C28PU" rel="nofollow sponsored noopener" target="_blank" onclick="try{gtag('event','uranai_pr_click',{tool:'garugaru-check',adv:'coconala',place:'result-bridge'});}catch(e){}">ココナラ電話占いの公式サイトを見る</a>
+<p class="rb-n">1分ごとに料金がかかります。料金と新規登録の特典の条件は公式サイトで確認してください。</p>
+</aside>
 <section id="line-cta-result" style="border:1px solid #e3ddd3;border-radius:6px;padding:24px 22px;margin:26px 0;background:#f7f5f2;text-align:center;">
   <p style="margin:0 0 8px;font-size:11px;letter-spacing:.18em;color:#7c2e42;font-family:Georgia,'Times New Roman',serif;">NOE OFFICIAL LINE</p>
   <p style="margin:0 0 12px;font-size:17px;font-weight:600;color:#1d242b;font-family:'Yu Mincho','游明朝',serif;line-height:1.5;">診断結果の読み解きと、週1回の判断材料をLINEで</p>
@@ -675,6 +696,7 @@ document.getElementById("diagBtn").addEventListener("click", () => {
   document.getElementById("rTips").innerHTML = tier.tips.map(t => `<li>${t}</li>`).join("");
   document.getElementById("rNote").textContent = tier.note;
   document.getElementById("rFlag").style.display = flag ? "" : "none";
+  document.getElementById("rbPr").style.display = flag ? "none" : "";
   document.getElementById("shortNote").style.display = mode === 'short' ? "" : "none";
 
   // メーター（モード別のレンジ・帯域比率・ラベル）
@@ -717,7 +739,7 @@ document.getElementById("shareCopy").addEventListener("click", () => {
   }).catch(() => { btn.textContent = "コピーできませんでした"; });
   track('garugaru_share', { method: 'copy' });
 });
-document.querySelectorAll('#result a[href*="px.a8.net"]').forEach(a => {
+document.querySelectorAll('#result a[href*="px.a8.net"]:not(.rb-btn)').forEach(a => {
   const offer = a.href.includes('5CWKMY') ? 'oisix' : a.href.includes('42GRGA') ? 'hoken_laundry' : 'soudanjo_hikaku';
   a.addEventListener('click', () => track('garugaru_pr_click', { offer }));
 });

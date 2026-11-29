@@ -168,6 +168,16 @@ a[style*="#7c2e42"]:hover{background:#5c2131!important}
 @media(max-width:600px){.tool-hero{min-height:190px}.tool-hero-inner{padding:18px 18px 16px}.hero-mark{width:44px;height:44px;margin-bottom:10px}}
 .result-head{background:linear-gradient(rgba(250,249,247,.9),rgba(250,249,247,.86)),url('../../images/lp/room-light.jpg') center/cover;padding:30px 24px 24px;text-align:center;border-bottom:1px solid var(--hair)}
 article a{overflow-wrap:anywhere;word-break:break-word}
+.rb-self{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:16px 18px;margin:0 0 18px}
+.rb-self h3{font-size:.98rem;margin:0 0 8px;font-weight:700;color:var(--ink);border:none;padding:0}
+.rb-self ol{margin:0;padding-left:1.3em;font-size:.88rem;line-height:1.85}
+.rb-self li{margin:0 0 4px}
+.rb-pr{border:1px solid var(--border);border-left:4px solid #7c2e42;border-radius:6px;padding:14px 16px;margin:0 0 22px;background:#fff}
+.rb-pr .rb-notice{font-size:.75rem;font-weight:700;color:var(--ink);margin:0 0 6px}
+.rb-pr .rb-h{font-weight:700;font-size:.95rem;margin:0 0 4px;color:var(--ink)}
+.rb-pr p{margin:0 0 10px;font-size:.85rem;line-height:1.8}
+.rb-pr .rb-btn{display:block;text-align:center;background:#7c2e42;color:#fff;font-weight:700;font-size:.85rem;padding:12px 10px;border-radius:2px;text-decoration:none}
+.rb-pr .rb-n{font-size:.72rem;color:#8a8f95;margin:10px 0 0}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "妻源病チェックリスト", "url": "https://www.noe-match.com/tools/saigenbyo-check/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "妻源病の危険度を45問（簡易15問）で診断する無料ツール。天気4段階判定＋妻に渡せる処方箋つき。", "publisher": {"@type": "Organization", "name": "Noe結婚設計室", "url": "https://www.noe-match.com/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://www.noe-match.com/"}, {"@type": "ListItem", "position": 2, "name": "無料ツール", "item": "https://www.noe-match.com/#tools"}, {"@type": "ListItem", "position": 3, "name": "妻源病チェックリスト"}]}</script>
@@ -258,6 +268,17 @@ article a{overflow-wrap:anywhere;word-break:break-word}
 <p style="font-size:.85rem;color:var(--ink-soft)">口頭の不満は流れます。書面の「仕様」は残ります。そのまま送れる例文：</p>
 <div style="background:var(--bg);border:1px dashed var(--line-strong);border-radius:6px;padding:14px 16px;font-size:.85rem;line-height:1.9">最近、体調があまり良くなくて、調べたら「妻源病」っていう状態に近いみたいだった。責めたいんじゃなくて、お願いを具体的に伝えたい。まず1つだけ：<strong>【例：ダメ出しの前に一言「ありがとう」がほしい／週1回、お互い自由時間を取ろう】</strong>。代わりに自分も直すところを1つ教えてほしい。</div>
 </div>
+<div class="rb-self" data-rb="20261129">
+<h3>自分でできる整理（結果の読み方と次にやること）</h3>
+<ol><li>点数より、どの領域に当てはまりが多かったかを見ます。「からだのサイン」「逃げ場の有無」が多いなら休む時間と距離の確保、「妻の低気圧度」「ふたりの気流」が多いなら伝え方の見直しが先です。</li><li>次にやることは1つに絞ります。上の処方箋から、今週できるものを1つだけ選んでください。</li><li>2週間ほどたったら同じモードでもう一度測り、点数と当てはまった領域が変わったかを比べます。</li></ol>
+</div>
+<aside class="rb-pr" id="rbPr" data-rb="20261129">
+<p class="pr-notice" style="font-size:10px;color:#a0a4a9;border:none;padding:0;margin:4px 0 0;line-height:1.4">PR</p>
+<p class="rb-h">整理しても気持ちが片づかないときは</p>
+<p>家族や友人には話しにくいことを、利害のない第三者に聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。</p>
+<a class="rb-btn" id="aff-coconala-saigenbyo-bridge" href="https://px.a8.net/svt/ejp?a8mat=4B8BWW+FJNJQI+2PEO+C28PU" rel="nofollow sponsored noopener" target="_blank" onclick="try{gtag('event','uranai_pr_click',{tool:'saigenbyo-check',adv:'coconala',place:'result-bridge'});}catch(e){}">ココナラ電話占いの公式サイトを見る</a>
+<p class="rb-n">1分ごとに料金がかかります。料金と新規登録の特典の条件は公式サイトで確認してください。</p>
+</aside>
 <hr class="r-divider">
 <div style="border:1px solid var(--border);border-radius:6px;padding:20px 22px;margin:26px 0;background:var(--bg)">
 <p style="font-size:.7rem;color:#999;margin:0 0 4px">PR</p>
@@ -628,6 +649,7 @@ document.getElementById("diagBtn").addEventListener("click", () => {
   document.getElementById("rNote").textContent = tier.note;
   document.getElementById("rMedFlag").style.display = medFlag ? "" : "none";
   document.getElementById("rDvFlag").style.display = dvFlag ? "" : "none";
+  document.getElementById("rbPr").style.display = (medFlag || dvFlag) ? "none" : "";
   document.getElementById("shortNote").style.display = mode === 'short' ? "" : "none";
 
   const m = METER[mode];
@@ -666,7 +688,7 @@ document.getElementById("shareCopy").addEventListener("click", () => {
   }).catch(() => { btn.textContent = "コピーできませんでした"; });
   track('saigenbyo_share', { method: 'copy' });
 });
-document.querySelectorAll('#result a[href*="px.a8.net"]').forEach(a => {
+document.querySelectorAll('#result a[href*="px.a8.net"]:not(.rb-btn)').forEach(a => {
   const offer = a.href.includes('5CWKMY') ? 'oisix' : 'hoken_laundry';
   a.addEventListener('click', () => track('saigenbyo_pr_click', { offer }));
 });
