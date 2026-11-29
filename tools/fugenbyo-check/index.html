@@ -633,6 +633,7 @@ document.getElementById("diagBtn").addEventListener("click", () => {
     `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(PAGE_URL)}&text=${encodeURIComponent(shareText)}`;
 
   track('fugenbyo_complete', { mode, tier: tier.name, score: total, answered });
+  track('tool_result', { tool: 'fugenbyo-check' });
 
   document.getElementById("result").classList.add("show");
   document.getElementById("result").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
