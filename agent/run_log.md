@@ -1,5 +1,71 @@
 # Agent Run Log
 
+## 2026-11-30　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本 / ツール是正1本
+
+### Phase 4-0 計測ゲート（ASP）
+
+`asp_results.md` の `last_updated: 2026-08-31`（91日前）→ **30日超 → ASPゲート閉鎖**。
+
+⚠️ ASP成果データが未供給（91日間）。今回の記事生成はCTA計測なしで行われる。新規アフィリエイトCTAは設置しない。
+
+### Phase 1 打順チェック
+
+- batting_order 3: `tools/tomobataraki-wariai` — cluster=統計、not_before なし、実査なし ✓ → ゲートへ進む
+- batting_order 4: `articles/koukousei-iryohi-data` — cluster=制度、not_before なし → ゲートへ進む
+- batting_order 5: `articles/sangokea-tokyo-data` — cluster=A、not_before なし → ゲートへ進む
+- batting_order 6: `tools/heikin-shokon-nenrei` — notes に「新規実査あり」→ **実査待ち**としてスキップ
+- batting_order 7: `tools/rikonritsu-todofuken` — cluster=統計、not_before=2026-10-06（通過）→ ゲートへ進む
+- batting_order 8: `articles/jukunen-rikon-data` — cluster=統計、not_before=2026-10-06（通過）→ ゲートへ進む
+- batting_order 9: `articles/funin-josei-katsushika-data` — cluster=制度、not_before なし → ゲートへ進む
+
+### Phase 2 需要ゲート
+
+全6件に対して `python3 scripts/tool_gate.py` / `python3 scripts/data_gate.py` を実行 → **全クエリ CHECK**（理由：SERPまたはサジェストの取得に失敗。クラウド環境のアウトバウンド制限によりHTTPS接続がブロック）。
+
+AGENT.md 規則「ネットワーク不通などでゲートが動かないときは作らない（需要を実測できないものは作らない）」に従い、**新規記事生成を中止**。6件すべて「CHECK・人の目視待ち」として今回はスキップ。
+
+### Phase 3 寄せ直し（silent_scan）
+
+`python3 scripts/silent_scan.py` 再生成（計測対象244本 / 表示ゼロ128本）。無修飾ヘッドターム最優先カテゴリからリライト未実施2本を選定・実施：
+
+**① articles/privacy-protection**（2回目リライト）
+- 旧 title：`マッチングアプリで職場・学校の知り合いにバレた｜発見した側・された側の対処法【2026年版】`
+- 新 title：`婚活中の30代がマッチングアプリで知り合いにバレた｜発見した側・された側の対処法【2026年版】`
+- 理由：無修飾ヘッドタームから「婚活中・30代」（属性固有修飾）へ寄せ直し。title・og:title・twitter:title・JSON-LD headline・h1・dateModified を同期。dateModified 2026-10-26→2026-11-30
+
+**② articles/renkatsu-vs-konkatsu**（2回目リライト）
+- 旧 title：`25〜29歳が恋活から婚活に切り替えるタイミング｜判断基準とアプリの乗り換え方【2026年版】`
+- 新 title：`25〜29歳女性が恋活から婚活に切り替えるタイミング｜判断基準とアプリの乗り換え方（2026年11月）`
+- 理由：無修飾ヘッドタームから「女性」（性別属性修飾）へ寄せ直し。title・og:title・twitter:title・JSON-LD headline・h1・dateModified を同期。dateModified 2026-10-26→2026-11-30
+
+- `rewrites.json` に2件記録 ✓
+- `python3 scripts/sitemap_sync.py` 実行 → sitemap.xml・sitemap-all.xml 各2件更新 ✓
+
+### Phase 4 ツール是正（打順が尽きたとき手順2）
+
+`agent/quality_backlog_tools.md` より title 33字 + LINE CTA 未設置1本を是正：
+
+**tools/fugenbyo-check**:
+- title「危険度を診断」→「危険度診断」（"を" 削除で33字→32字）。title・og:title・twitter:title・JSON-LDすべて更新
+- `<section id="line-cta-result">` を `id="result"` セクション内（resultCard close直後）に追加（lin.ee/unbDsCR）
+- `quality_backlog_tools.md` から当該エントリを削除 ✓
+- factory_audit: ツール既知バックログ 17 → 16 ✓
+
+### locks/observing 確認
+
+- locks[]：全エントリが2026-10期限 → すべて **EXPIRED** ✓
+- observing：`/tools/saigenbyo-check/` のみ（今回の操作対象外）
+
+### factory_audit
+
+`python3 scripts/factory_audit.py` → 後述
+
+### ASP更新依頼
+
+⚠️ `agent/asp_results.md` の `last_updated` が 2026-08-31（91日経過）。次回ラン前に人手での更新をお願いします。ASP管理画面（a8.net・afb）の当月成果数値を `agent/asp_results.md` に貼り付け、`last_updated` を今日の日付に更新してください。
+
+---
+
 ## 2026-11-23　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本 / ツール是正1本
 
 ### Phase 4-0 計測ゲート（ASP）
