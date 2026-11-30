@@ -42,6 +42,13 @@ noteがクロール需要を動かすかを測っている対照群で、申請�
 
 ### 未申請
 
+#### 2026-11-30 寄せ直し
+
+```
+https://www.noe-match.com/articles/privacy-protection/      ← 寄せ直し（婚活中の30代属性へ）
+https://www.noe-match.com/articles/renkatsu-vs-konkatsu/    ← 寄せ直し（25〜29歳女性属性へ）
+```
+
 #### 2026-10-20 新規
 
 ```
