@@ -255,16 +255,16 @@
     "reason": "無修飾ヘッドタームが表示ゼロ（初回リライト）。「主要5アプリ」の抽象修飾をPairs・Omiai・withの具名固有修飾に差し替え、無料/有料の機能差訴求クエリに寄せた"
   },
   "articles/privacy-protection": {
-    "date": "2026-10-26",
-    "from": "マッチングアプリで知り合いを見つけた・見つかった時の対処｜バレた後にどうするか【2026年版】",
-    "to": "マッチングアプリで職場・学校の知り合いにバレた｜発見した側・された側の対処法【2026年版】",
-    "reason": "無修飾ヘッドタームが表示ゼロ（初回リライト）。「職場・学校」の属性固有修飾を追加し、バレた後の対処クエリ（発見した側・された側）に角度を切り替え。intro・description・JSON-LDも更新"
+    "date": "2026-11-30",
+    "from": "マッチングアプリで職場・学校の知り合いにバレた｜発見した側・された側の対処法【2026年版】",
+    "to": "婚活中の30代がマッチングアプリで知り合いにバレた｜発見した側・された側の対処法【2026年版】",
+    "reason": "無修飾ヘッドタームから婚活中・30代属性へ寄せ直し。title・og:title・twitter:title・JSON-LD headline・h1・dateModified更新"
   },
   "articles/renkatsu-vs-konkatsu": {
-    "date": "2026-10-26",
-    "from": "恋活から婚活に切り替えるタイミング｜目的が変わった時のアプリの乗り換え方【2026年版】",
-    "to": "25〜29歳が恋活から婚活に切り替えるタイミング｜判断基準とアプリの乗り換え方【2026年版】",
-    "reason": "無修飾ヘッドタームが表示ゼロ（初回リライト）。「25〜29歳」の年代固有修飾に切り替え、切り替えタイミング判断クエリに寄せた。intro・description・JSON-LDも更新"
+    "date": "2026-11-30",
+    "from": "25〜29歳が恋活から婚活に切り替えるタイミング｜判断基準とアプリの乗り換え方【2026年版】",
+    "to": "25〜29歳女性が恋活から婚活に切り替えるタイミング｜判断基準とアプリの乗り換え方（2026年11月）",
+    "reason": "無修飾ヘッドタームから女性属性へ寄せ直し。title・og:title・twitter:title・JSON-LD headline・h1・dateModified更新"
   },
   "articles/price-comparison": {
     "date": "2026-11-02",
@@ -290,16 +290,16 @@
     "to": "婚活を始める30代女性が安全なマッチングアプリを選ぶ基準｜業者・サクラ対策（2026年11月）",
     "reason": "無修飾ヘッドタームから30代女性・婚活開始属性へ寄せ直し"
   },
-  "articles/privacy-protection": {
-    "date": "2026-11-30",
-    "from": "マッチングアプリで職場・学校の知り合いにバレた｜発見した側・された側の対処法【2026年版】",
-    "to": "婚活中の30代がマッチングアプリで知り合いにバレた｜発見した側・された側の対処法【2026年版】",
-    "reason": "無修飾ヘッドタームから婚活中・30代属性へ寄せ直し。title・og:title・twitter:title・JSON-LD headline・h1・dateModified更新"
+  "articles/age-data": {
+    "date": "2026-12-03",
+    "from": "Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月）",
+    "to": "Omiai・Pairs・with 年齢層｜30代以下84%を公表しているのはOmiaiのみ（2026年12月）",
+    "reason": "無修飾ヘッドタームが表示ゼロ（silent_scanリライト）。84%公表数値を明示する具体修飾に切り替え。title・h1・og:title・twitter:title・JSON-LD headline・breadcrumb・dateModified更新"
   },
-  "articles/renkatsu-vs-konkatsu": {
-    "date": "2026-11-30",
-    "from": "25〜29歳が恋活から婚活に切り替えるタイミング｜判断基準とアプリの乗り換え方【2026年版】",
-    "to": "25〜29歳女性が恋活から婚活に切り替えるタイミング｜判断基準とアプリの乗り換え方（2026年11月）",
-    "reason": "無修飾ヘッドタームから女性属性へ寄せ直し。title・og:title・twitter:title・JSON-LD headline・h1・dateModified更新"
+  "articles/compare-popular": {
+    "date": "2026-12-03",
+    "from": "Pairs・with・Omiai比較｜30代女性が婚活で選ぶならどれか【2026年版】",
+    "to": "Pairs・with・Omiai比較【30代婚活女性の使い分け】｜量・きっかけ・温度感別（2026年12月）",
+    "reason": "無修飾ヘッドタームが表示ゼロ（silent_scanリライト）。「使い分け方」「量・きっかけ・温度感」の具体機能修飾に切り替え。title・h1・og:title・twitter:title・JSON-LD headline・breadcrumb・dateModified更新"
   }
 }

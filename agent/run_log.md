@@ -1,5 +1,39 @@
 # Agent Run Log
 
+## 2026-12-03　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本
+
+### Phase 4-0 計測ゲート（ASP）
+
+`asp_results.md` の `last_updated: 2026-08-31`（94日前）→ **30日超 → ASPゲート閉鎖**。
+
+⚠️ ASP成果データが未供給（94日間）。新規アフィリエイトCTAは設置しない。
+
+**→ ASP管理画面の数字を `agent/asp_results.md` に貼ってください（現在94日間未更新）**
+
+### Phase 1 打順チェック
+
+- batting_order 3: `tools/tomobataraki-wariai` — cluster=統計、not_before なし → ゲートへ進む
+- batting_order 4: `articles/koukousei-iryohi-data` — cluster=制度 → ゲートへ進む
+- batting_order 5: `articles/sangokea-tokyo-data` — cluster=A → ゲートへ進む
+
+### Phase 1 ゲート結果
+
+tool_gate.py / data_gate.py → 全件 **CHECK**（ネットワーク不通・SERP到達不可）
+
+AGENT.md ルール「ネットワーク不通などでゲートが動かないときは作らない」に従い、今週は新記事・新ツール生成をスキップ。
+
+### Phase 2 silent_scan リライト（2本）
+
+| slug | from | to |
+|------|------|----|
+| articles/age-data | Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月） | Omiai・Pairs・with 年齢層｜30代以下84%を公表しているのはOmiaiのみ（2026年12月） |
+| articles/compare-popular | Pairs・with・Omiai比較｜30代女性が婚活で選ぶならどれか【2026年版】 | Pairs・with・Omiai比較【30代婚活女性の使い分け】｜量・きっかけ・温度感別（2026年12月） |
+
+- sitemap.xml / sitemap-all.xml lastmod 2件更新
+- factory_audit.py: 新規FAIL **0本**
+
+---
+
 ## 2026-11-30　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本 / ツール是正1本
 
 ### Phase 4-0 計測ゲート（ASP）
