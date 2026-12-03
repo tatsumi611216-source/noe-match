@@ -324,8 +324,8 @@
         {
             "keyword": "with 心理テスト",
             "targetPath": "/articles/with-guide/",
-            "status": "active",
-            "nextReviewDate": "2026-10-15",
+            "status": "observing",
+            "nextReviewDate": "2026-12-10",
             "actions": [
                 {
                     "date": "2026-10-08",
@@ -343,6 +343,26 @@
                         "sitemap.xml",
                         "sitemap-all.xml"
                     ]
+                },
+                {
+                    "date": "2026-12-03",
+                    "rankAtAction": 9.7,
+                    "window": "2026-11-02〜2026-11-29",
+                    "needs": "withを使っている人が、期間限定の心理テストがいつ入れ替わるのか、画面に出る「参加中」の意味、やり直しや結果の削除ができるか、受けると何が得か（攻略）を知りたくて検索している。",
+                    "gap": "関連語（期間限定・攻略・参加中とは・いつ）で表示が多いのに、title・descriptionは「どこ？攻略法まとめ」と料金中心で、期間限定・参加中に答えると読めなかった。導入要約は出典の無い全称（唯一・最も安い・返礼率2倍以上）だった。本文に公式ヘルプの事実（期間限定は毎日10回無料いいね・やり直し不可・結果削除不可・超性格分析は受け直し可）が無かった。",
+                    "done": "titleを『withの心理テストはどこ？期間限定・参加中の意味と攻略』に変更（og:title・twitter:title・JSON-LD headline・パンくず同期）。description（meta・og・twitter・JSON-LD）を心理テストの答え先頭に書き換え。導入要約を常設/期間限定・無料いいね・やり直し不可・料金に差し替え、出典の無い全称を削除。期間限定のH3内にH4『期間限定テストの特典・やり直し・「参加中」表示』を追加（出典=with公式ヘルプ・2026-12-03確認。参加中表示は公式記載なしと明記）。最終更新/dateModified・sitemap lastmodを2026-12-03に。H1・CTA・JSは不変。前回(10/8 content+faq)と違う型として title/intro を主に使用。",
+                    "type": [
+                        "title",
+                        "intro",
+                        "content"
+                    ],
+                    "files": [
+                        "articles/with-guide/index.html",
+                        "sitemap.xml",
+                        "sitemap-all.xml"
+                    ],
+                    "published": false,
+                    "publishNote": "inspector PASS（再検品）・factory_audit exit0。ChatGPTレビューが専用プロファイル使用中で実行できず、承認#891の条件未達のため未push（ブランチ seo-watch-1203）。公開した日を起点に nextReviewDate を公開日+7日へ付け直す。"
                 }
             ],
             "reviews": [
@@ -427,7 +447,7 @@
         {
             "keyword": "妻源病 チェック リスト",
             "targetPath": "/tools/saigenbyo-check/",
-            "status": "observing",
+            "status": "active",
             "nextReviewDate": "2026-11-12",
             "actions": [
                 {
@@ -448,7 +468,16 @@
                     ]
                 }
             ],
-            "reviews": []
+            "reviews": [
+                {
+                    "date": "2026-12-03",
+                    "window": "2026-11-23〜2026-11-29（7日窓）",
+                    "rankBefore": 9.1,
+                    "rankAfter": 3.4,
+                    "impressions": 8,
+                    "verdict": "改善・未達"
+                }
+            ]
         }
     ],
     "locks": [
