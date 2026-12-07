@@ -1,5 +1,52 @@
 # Agent Run Log
 
+## 2026-12-07　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本
+
+### Phase 4-0 計測ゲート（ASP）
+
+`asp_results.md` の `last_updated: 2026-08-31`（98日前）→ **30日超 → ASPゲート閉鎖**。
+
+⚠️ ASP成果データが未供給（98日間）。今回の記事生成はCTA計測なしで行われる。新規アフィリエイトCTAは設置しない。
+
+### Phase 1 打順チェック
+
+- batting_order 3: `tools/tomobataraki-wariai` — cluster=統計、not_before なし、実査なし ✓ → ゲートへ進む
+- batting_order 6: `tools/heikin-shokon-nenrei` — notes に「新規実査あり」→ **実査待ち**としてスキップ
+- batting_order 7: `articles/rikonritsu-data` — cluster=統計、not_before=2026-10-06（通過）→ ゲートへ進む
+
+### Phase 2 需要ゲート
+
+- **BO=3 (tools/tomobataraki-wariai)**: `tool_gate.py "共働き 割合" "共働き世帯 推移"` → **CHECK**（理由：SERPまたはサジェストの取得に失敗。クラウド環境のアウトバウンド制限によりHTTPS接続がブロック）
+- **BO=7 (articles/rikonritsu-data)**: `tool_gate.py "離婚率" "離婚 率"` + `data_gate.py "離婚率"` → **CHECK / 取得失敗**（同上）
+
+AGENT.md 規則「ネットワーク不通などでゲートが動かないときは作らない（需要を実測できないものは作らない）」に従い、**新規記事生成を中止**。
+
+### Phase 8 silent_scan リライト（2件）
+
+silent_scan.py 実行（計測対象223本 / 表示ゼロ105本）。無修飾ヘッドターム最優先カテゴリからリライト未実施・最も古い2本を選定・実施：
+
+**① articles/compare-popular**（3度目リライト）
+- 旧 title：`Pairs・with・Omiai比較｜30代女性が婚活で選ぶならどれか【2026年版】`
+- 新 title：`婚活中の30代女性がPairs・with・Omiai比較｜向き・不向きと選び直す基準（2026年12月）`
+- 理由：「婚活中の」状況修飾追加、「選び直す基準」の具体的行動意図、【2026年版】→（2026年12月）鮮度更新。title・og:title・twitter:title・h1・breadcrumb・JSON-LD headline＋BreadcrumbList・dateModified・byline 更新
+
+**② articles/success-stories**（3度目リライト）
+- 旧 title：`看護師・会社員がPairs・Omiaiで結婚した体験談｜成婚まで何ヶ月かかったか`
+- 新 title：`マッチングアプリ婚活の成婚体験談｜看護師・会社員がPairs・Omiaiで何ヶ月かかったか`
+- 理由：無修飾ヘッドタームから「マッチングアプリ婚活の成婚体験談」の複合クエリ頭語へ再構成。職業修飾（看護師・会社員）を後段に配置。同フィールド更新
+
+- `rewrites.json` に2件記録 ✓
+- `python3 scripts/sitemap_sync.py` 実行 → sitemap.xml・sitemap-all.xml 各2件更新（compare-popular: 2026-12-05→2026-12-07、success-stories: 2026-08-23→2026-12-07）✓
+
+### 監査結果
+- factory_audit.py: 新規FAIL 0本（既知バックログ 23本、ツール 16本）✓
+
+---
+
+⚠️ **ASP管理画面の数字を `agent/asp_results.md` に貼ってください**（last_updated: 2026-08-31から更新なし・98日経過）。A8: `media-console.a8.net/report/site` → 期間「今年」でサイト別クリック・発生・確定・報酬を取得してください。
+
+---
+
 ## 2026-11-30　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本 / ツール是正1本
 
 ### Phase 4-0 計測ゲート（ASP）
