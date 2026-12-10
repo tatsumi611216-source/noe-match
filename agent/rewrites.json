@@ -16,9 +16,11 @@
     "to": "恋活から婚活に切り替えるタイミング【2026年版】目的が変わった時のアプリの乗り換え方"
   },
   "app-plus-agency": {
-    "date": "2026-07-30",
-    "from": "マッチングアプリと結婚相談所の併用戦略｜成婚確率を最大化する使い方",
-    "to": "結婚相談所に入らなくていい人の条件【2026年版】アプリだけで足りるかの判断基準"
+    "date": "2026-12-10",
+    "type": "title_rewrite",
+    "before": "結婚相談所に入らなくていい人の条件｜アプリだけで足りるかの判断基準【2026年版】",
+    "after": "30代会社員が結婚相談所を迷ったとき｜アプリだけで済む条件と費用分岐点【2026年版】",
+    "reason": "silent_scan優先リスト（無修飾ヘッドターム・表示ゼロ）。「30代会社員」属性固有修飾を追加し、相談所検討時の費用分岐点クエリに寄せた。title・og:title・twitter:title・h1・JSON-LD headline・dateModified・article:modified_time・intro段落 更新"
   },
   "free-vs-paid": {
     "date": "2026-09-24",
@@ -149,11 +151,11 @@
     "reason": "90位。3,709→4,508字。公表状況表＋料金は画像のため要確認と明記"
   },
   "age-data": {
-    "date": "2026-11-16",
-    "type": "title_sync",
-    "before": "Omiai・Pairs・withの年齢構成｜30代が確認すべき公表状況と実数【2026年版】",
-    "after": "Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月）",
-    "reason": "title/og/twitter/JSON-LD を h1 に同期。「婚活前に」意図修飾追加、【2026年版】→（2026年11月）統一"
+    "date": "2026-12-10",
+    "type": "title_rewrite",
+    "before": "Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月）",
+    "after": "Omiai・Pairs・with 年齢層｜30代女性が調べた公表・非公表の違い（2026年11月）",
+    "reason": "silent_scan優先リスト（無修飾ヘッドターム・表示ゼロ）。「30代女性」属性固有修飾を追加し、公表/非公表の逆説的切り口でクエリに寄せた。title・og:title・twitter:title・h1・JSON-LD headline・dateModified・article:modified_time 更新"
   },
   "tools/fugenbyo-check": {
     "date": "2026-08-24",
@@ -292,5 +294,12 @@
     "from": "女性が初めてマッチングアプリを選ぶときの安全基準｜業者・サクラ対策4項目【2026年版】",
     "to": "婚活を始める30代女性が安全なマッチングアプリを選ぶ基準｜業者・サクラ対策（2026年11月）",
     "reason": "無修飾ヘッドタームから30代女性・婚活開始属性へ寄せ直し"
+  },
+  "tools/sengyoshufu-wariai": {
+    "date": "2026-12-10",
+    "type": "phase2_ctr",
+    "before": "専業主婦の割合は22.2%（2025年）｜1985年からの推移",
+    "after": "専業主婦の割合22.2%（2025年）｜40年の推移と年代別",
+    "reason": "Phase 2 CTR最適化。GSC: 「専業主婦 割合」pos=9.5 ctr=0.2% imp=396。「年代別」サジェストクエリ（pos=6.7 ctr=1.7%）を末尾に追加し、年代層訴求で差別化。title・og:title・twitter:title・dateModified 更新（h1はツール機能を説明するため変更なし）"
   }
 }

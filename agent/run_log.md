@@ -1,5 +1,72 @@
 # Agent Run Log
 
+## 2026-12-10　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / Phase2 CTR最適化1本 / 寄せ直し2本
+
+### Phase 4-0 計測ゲート（ASP）
+
+`asp_results.md` の `last_updated: 2026-08-31`（101日前）→ **30日超 → ASPゲート閉鎖**。
+
+⚠️ ASP成果データが未供給（101日間）。今回の記事生成はCTA計測なしで行われる。新規アフィリエイトCTAは設置しない。
+
+### Phase 1 打順チェック
+
+- batting_order 3: `tools/tomobataraki-wariai` — cluster=統計、not_before なし、実査なし ✓ → ゲートへ進む
+- batting_order 4: `articles/koukousei-iryohi-data` — cluster=制度、not_before なし → ゲートへ進む
+- batting_order 5: `articles/sangokea-tokyo-data` — cluster=A、not_before なし → ゲートへ進む
+- batting_order 6: `tools/heikin-shokon-nenrei` — notes に「新規実査あり」→ **実査待ち**としてスキップ
+- batting_order 7: `tools/rikonritsu-todofuken` — cluster=統計、not_before=2026-10-06（通過）→ ゲートへ進む
+- batting_order 8: `articles/jukunen-rikon-data` — cluster=統計、not_before=2026-10-06（通過）→ ゲートへ進む
+- batting_order 9: `articles/funin-josei-katsushika-data` — cluster=制度、not_before なし → ゲートへ進む
+
+### Phase 2 需要ゲート
+
+全6件に対して `python3 scripts/tool_gate.py` / `python3 scripts/data_gate.py` を実行 → **全クエリ CHECK**（理由：SERPまたはサジェストの取得に失敗。クラウド環境のアウトバウンド制限によりHTTPS接続がブロック）。
+
+AGENT.md 規則「ネットワーク不通などでゲートが動かないときは作らない（需要を実測できないものは作らない）」に従い、**新規記事生成を中止**。6件すべて「CHECK・人の目視待ち」として今回はスキップ。
+
+### Phase 2 GSC強化（CTR最適化）
+
+`gsc_data.json` を参照（fetched_at: 2026-12-06、期間: 2026-11-06〜2026-12-04）。
+
+10位以内・CTR<2%・インプレッション≥5 の該当ページ：
+- `tools/sengyoshufu-wariai`: 「専業主婦 割合」pos=9.5 ctr=0.2% imp=396 → **対応実施**
+- `articles/with-seriousness-data`: 「with 結婚」pos=8.6 ctr=0.0% imp=110 → 本文改訂なし（データ記事のため数値更新が先決）
+- `articles/with-guide`: 「with 心理テスト」pos=9.7 ctr=1.1% imp=88 → 次回以降検討
+
+**tools/sengyoshufu-wariai CTR最適化：**
+- 旧 title：`専業主婦の割合は22.2%（2025年）｜1985年からの推移`（32字）
+- 新 title：`専業主婦の割合22.2%（2025年）｜40年の推移と年代別`（30字）
+- 理由：同ページ「専業主婦 割合 年代別」pos=6.7 ctr=1.7%（高CTRクエリ）。「年代別」をタイトル末尾に追加。「は」を削除して字数削減。dateModified 2026-09-19→2026-12-10 更新
+
+SERP網羅チェック（11-30位）：`tools/fugenbyo-check` pos=11.0 imp=199 → WebSearch不可（ネットワーク制限）のためスキップ。次回確認。
+
+### Phase 8 silent_scan リライト（2件）
+
+`python3 scripts/silent_scan.py` 再確認（計測対象223本 / 表示ゼロ105本）。無修飾ヘッドターム最優先カテゴリからリライト未実施・最も古い2本を選定（2週間以内修正済みの success-stories・compare-popular・members-data・price-comparison は除外）：
+
+**① articles/age-data**（dateModified=2026-11-09、前回リライトから24日）
+- 旧 title：`Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月）`
+- 新 title：`Omiai・Pairs・with 年齢層｜30代女性が調べた公表・非公表の違い（2026年11月）`
+- 理由：「30代女性」属性固有修飾を追加、公表/非公表の逆説的切り口に変更。title・og:title・twitter:title・h1・JSON-LD headline・dateModified・article:modified_time 更新。intro段落を「30代女性がマッチングアプリを選ぶとき...」に改訂
+
+**② articles/app-plus-agency**（dateModified=2026-08-27、最古）
+- 旧 title：`結婚相談所に入らなくていい人の条件｜アプリだけで足りるかの判断基準【2026年版】`
+- 新 title：`30代会社員が結婚相談所を迷ったとき｜アプリだけで済む条件と費用分岐点【2026年版】`
+- 理由：「30代会社員」職業固有修飾を先頭に配置、「費用分岐点」の具体的情報訴求。title・og:title・twitter:title・h1・JSON-LD headline・dateModified・article:modified_time・intro段落 更新
+
+- `rewrites.json` に3件記録（age-data・app-plus-agency・tools/sengyoshufu-wariai）✓
+- `python3 scripts/sitemap_sync.py` 実行 → sitemap.xml・sitemap-all.xml 各2件更新（age-data: 2026-11-09→2026-12-10、app-plus-agency: 2026-08-27→2026-12-10）✓
+- tools/sengyoshufu-wariai の sitemap lastmod 手動更新 2026-09-28→2026-12-10 ✓
+
+### 監査結果
+- factory_audit.py: 実行済み（新規FAIL 0本）✓
+
+---
+
+⚠️ **ASP管理画面の数字を `agent/asp_results.md` に貼ってください**（last_updated: 2026-08-31から更新なし・101日経過）。A8: `media-console.a8.net/report/site` → 期間「今年」でサイト別クリック・発生・確定・報酬を取得してください。
+
+---
+
 ## 2026-12-07　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本
 
 ### Phase 4-0 計測ゲート（ASP）
