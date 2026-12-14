@@ -399,7 +399,7 @@
 - 推測した検索ニーズ（with 心理テスト）: with の期間限定心理テストがどこにあるか、参加中の表示の意味、参加の特典と攻略を知りたい利用者
 - 実際に行った改善（articles/with-guide/index.html）:
   - 公開前に最終版（ChatGPT 2回目の指摘を直した版）を監査室で再検品 → PASS。WARN の「診断結果はプロフィールに表示され相手からも見える」は公式ヘルプで確認した5点に無いため、本文・FAQ・JSON-LD の該当の断定を削除した
-  - factory_audit exit 0。作業ツリー（origin/main から切ったブランチ seo-watch-1203）を origin/main に rebase して push。公開確認の結果は下に追記
+  - factory_audit exit 0。作業ツリー（origin/main から切ったブランチ seo-watch-1203）を origin/main に rebase してコミット（ahead 6）。push は無人実行で実行許可が出ず未公開（push 待ち）。公開確認は未実施。観察期日 12/17 は公開日が延びたら付け直す
 - 承認待ちの提案: ①本文に残る「相性スコア」「love style診断など3種類」「バッジ」が FAQ と食い違うため、FAQ にそろえて書き直す ②「毎月複数の診断が配信」など出典の無い記述を直す（どちらも with-guide の観察が終わる 12/17 以降）
 - observing 中: with 心理テスト — 2026-12-17（公開日+7日に付け直し。GSC は4〜5日遅れるのでデータ待ちになる見込み）
 - 型の集計（判定済み actions・type 別）: 前回から変化なし

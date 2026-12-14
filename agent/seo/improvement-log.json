@@ -361,9 +361,9 @@
                         "sitemap.xml",
                         "sitemap-all.xml"
                     ],
-                    "published": "2026-12-10 公開（承認#891の範囲③・push）",
+                    "published": "未公開（12/10時点 push待ち・最終検品済。無人実行で push の実行許可が出ない）",
                     "publishNote": "inspector PASS（再検品）・factory_audit exit0。ChatGPTレビューが専用プロファイル使用中で実行できず、承認#891の条件未達のため未push（ブランチ seo-watch-1203）。公開した日を起点に nextReviewDate を公開日+7日へ付け直す。",
-                    "note": "12/3にローカルで改善→ChatGPTレビュー（修正要→指摘反映）とinspector（BLOCK2件→修正→PASS）を通過（12/7）。push 待ち。12/7の追加修正: H1をtitleと同文に、FAQの根拠未確認の仕様（診断タブ・3種類のバッジ・0〜100%スコア）と最上級表現を除去、公式ヘルプへの導線、パンくず・基準日・更新日の整合。観察窓は公開日起点。nextReviewDate は公開した日+7日に付け直す。12/10: 最終版を監査室で再検品しPASS（WARN: 公式ヘルプで未確認の「結果はプロフィールに表示され相手に見える」）→該当の断定2か所を削除してfactory_audit exit0→公開。nextReviewDate を公開日+7日の12/17に付け直し"
+                    "note": "12/3にローカルで改善→ChatGPTレビュー（修正要→指摘反映）とinspector（BLOCK2件→修正→PASS）を通過（12/7）。push 待ち。12/7の追加修正: H1をtitleと同文に、FAQの根拠未確認の仕様（診断タブ・3種類のバッジ・0〜100%スコア）と最上級表現を除去、公式ヘルプへの導線、パンくず・基準日・更新日の整合。観察窓は公開日起点。nextReviewDate は公開した日+7日に付け直す。12/10: 最終版を監査室で再検品しPASS（WARN: 公式ヘルプで未確認の「結果はプロフィールに表示され相手に見える」）→該当の断定2か所を削除してfactory_audit exit0→コミット（push は許可が出ず待ち）。nextReviewDate は仮に12/17とし、公開した日+7日に付け直す"
                 }
             ],
             "reviews": [
