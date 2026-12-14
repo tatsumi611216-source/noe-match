@@ -1,5 +1,35 @@
 # Agent Run Log
 
+## 2026-12-14　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本
+
+### Phase 4-0 計測ゲート（ASP）
+
+`asp_results.md` の `last_updated: 2026-08-31`（107日前）→ **30日超 → ASPゲート閉鎖**。
+
+⚠️ ASP成果データが未供給（107日間）。今回は新CTAなし。
+
+### Step 4–6: ツールゲート（データ記事候補）
+- **BO=3 (tools/tomobataraki-wariai)**: tool_gate.py → CHECK（ネットワーク不通。クラウド実行環境はGoogle Suggest/DDG SERPへの外向き通信を遮断）
+- **BO=4 (articles/koukousei-iryohi-data)**: data_gate.py → CHECK（同上）
+- **BO=5 (articles/sangokea-tokyo-data)**: data_gate.py → CHECK（同上）
+- **BO=6 (tools/heikin-shokon-nenrei)**: スキップ（notes: "新規実査あり"）
+- **BO=7 (tools/rikonritsu-todofuken)**: tool_gate.py → CHECK（ネットワーク不通）
+- **BO=8 (articles/jukunen-rikon-data)**: data_gate.py → CHECK（ネットワーク不通）
+- **BO=9 (articles/funin-josei-katsushika-data)**: data_gate.py → CHECK（ネットワーク不通）
+- AGENT.md「ネットワーク不通などでゲートが動かないときは作らない」に従い新規記事作成なし
+
+### Step 8: silent_scan リライト（2件）
+- **app-plus-agency**: "結婚相談所に入らなくていい人の条件｜アプリだけで足りるかの判断基準【2026年版】" → "30代女性が結婚相談所を使わずアプリだけで婚活できる条件｜費用・サポートから判断する方法（2026年12月）"
+  - 無修飾ヘッドタームから「30代女性」属性固有修飾へ寄せ直し。費用・サポートという具体的判断軸を前面化
+  - title/og:title/twitter:title/h1/breadcrumb/JSON-LD headline/dateModified/byline/intro段落 更新
+- **compare-20s**: "Tapple vs with vs Pairs 比較｜20代前半が最初に選ぶアプリはどれか【2026年版】" → "20代前半の恋活にTapple・with・Pairsを比較｜目的と予算で選ぶ基準（2026年12月）"
+  - 無修飾ヘッドタームから「恋活」行動修飾へ寄せ直し。【2026年版】→（2026年12月）で鮮度更新
+  - title/og:title/twitter:title/h1/breadcrumb/JSON-LD headline/dateModified/byline/intro段落 更新
+
+### 監査結果
+- factory_audit.py: 新規FAIL 0本（既知バックログ 23本、ツール 16本）
+- sitemap_sync.py: app-plus-agency・compare-20s の lastmod を 2026-12-14 に更新
+
 ## 2026-12-07　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本
 
 ### Phase 4-0 計測ゲート（ASP）
