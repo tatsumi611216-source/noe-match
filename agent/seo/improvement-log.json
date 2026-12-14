@@ -324,8 +324,8 @@
         {
             "keyword": "with 心理テスト",
             "targetPath": "/articles/with-guide/",
-            "status": "active",
-            "nextReviewDate": "2026-10-15",
+            "status": "observing",
+            "nextReviewDate": "2026-12-21",
             "actions": [
                 {
                     "date": "2026-10-08",
@@ -343,6 +343,27 @@
                         "sitemap.xml",
                         "sitemap-all.xml"
                     ]
+                },
+                {
+                    "date": "2026-12-03",
+                    "rankAtAction": 9.7,
+                    "window": "2026-11-02〜2026-11-29",
+                    "needs": "withを使っている人が、期間限定の心理テストがいつ入れ替わるのか、画面に出る「参加中」の意味、やり直しや結果の削除ができるか、受けると何が得か（攻略）を知りたくて検索している。",
+                    "gap": "関連語（期間限定・攻略・参加中とは・いつ）で表示が多いのに、title・descriptionは「どこ？攻略法まとめ」と料金中心で、期間限定・参加中に答えると読めなかった。導入要約は出典の無い全称（唯一・最も安い・返礼率2倍以上）だった。本文に公式ヘルプの事実（期間限定は毎日10回無料いいね・やり直し不可・結果削除不可・超性格分析は受け直し可）が無かった。",
+                    "done": "titleを『withの心理テストはどこ？期間限定・参加中の意味と攻略』に変更（og:title・twitter:title・JSON-LD headline・パンくず同期）。description（meta・og・twitter・JSON-LD）を心理テストの答え先頭に書き換え。導入要約を常設/期間限定・無料いいね・やり直し不可・料金に差し替え、出典の無い全称を削除。期間限定のH3内にH4『期間限定テストの特典・やり直し・「参加中」表示』を追加（出典=with公式ヘルプ・2026-12-03確認。参加中表示は公式記載なしと明記）。最終更新/dateModified・sitemap lastmodを2026-12-03に。H1・CTA・JSは不変。前回(10/8 content+faq)と違う型として title/intro を主に使用。",
+                    "type": [
+                        "title",
+                        "intro",
+                        "content"
+                    ],
+                    "files": [
+                        "articles/with-guide/index.html",
+                        "sitemap.xml",
+                        "sitemap-all.xml"
+                    ],
+                    "published": "未公開（12/14時点。承認#1369 の中で公開待ち・最終検品済）",
+                    "publishNote": "inspector PASS（再検品）・factory_audit exit0。ChatGPTレビューが専用プロファイル使用中で実行できず、承認#891の条件未達のため未push（ブランチ seo-watch-1203）。公開した日を起点に nextReviewDate を公開日+7日へ付け直す。",
+                    "note": "12/3にローカルで改善→ChatGPTレビュー（修正要→指摘反映）とinspector（BLOCK2件→修正→PASS）を通過（12/7）。push 待ち。12/7の追加修正: H1をtitleと同文に、FAQの根拠未確認の仕様（診断タブ・3種類のバッジ・0〜100%スコア）と最上級表現を除去、公式ヘルプへの導線、パンくず・基準日・更新日の整合。観察窓は公開日起点。nextReviewDate は公開した日+7日に付け直す。12/10: 最終版を監査室で再検品しPASS（WARN: 公式ヘルプで未確認の「結果はプロフィールに表示され相手に見える」）→該当の断定2か所を削除してfactory_audit exit0→コミット（push は許可が出ず待ち）。nextReviewDate は仮に12/17とし、公開した日+7日に付け直す。12/14: 未公開のため期日を仮の12/21に変更。公開した日+7日に付け直す"
                 }
             ],
             "reviews": [
@@ -427,7 +448,7 @@
         {
             "keyword": "妻源病 チェック リスト",
             "targetPath": "/tools/saigenbyo-check/",
-            "status": "observing",
+            "status": "active",
             "nextReviewDate": "2026-11-12",
             "actions": [
                 {
@@ -448,7 +469,16 @@
                     ]
                 }
             ],
-            "reviews": []
+            "reviews": [
+                {
+                    "date": "2026-12-03",
+                    "window": "2026-11-23〜2026-11-29（7日窓）",
+                    "rankBefore": 9.1,
+                    "rankAfter": 3.4,
+                    "impressions": 8,
+                    "verdict": "改善・未達"
+                }
+            ]
         }
     ],
     "locks": [
@@ -726,6 +756,16 @@
             "path": "/tools/app-kekkonritsu-data/",
             "until": "2026-11-06",
             "reason": "広告の判断の場面への移設試験（2026-10-08・ブランチ feat/aff-monetize-20261008・結婚相談所比較ネット aff-soudanjo）の判定待ち。本番反映の翌日から28日（判定日は反映日+29日。10/8反映なら11/5〜6）まで、title・本文・ほかの広告・内部リンクを変えない。判定は agent/aff_trial_20261008.md の暫定基準（GPT-6 提言 2026-10-08 §2）: 広告を見たセッション30未満は判定保留／30以上・別セッション2クリック以上・表示後クリック率3%以上なら類似1〜2ページへ追加試験／60以上見られて0クリックなら文言でなく案件と読者の目的の一致を見直す。until は 10/8 反映を前提にした仮の日付で、反映日がずれたら反映日+29日に延ばす。"
+        },
+        {
+            "path": "/tools/sengyoshufu-wariai/",
+            "until": "2026-12-28",
+            "reason": "CTR改修（title ほか・ブランチ ctr-1214・承認#1369 で公開待ち）の判定待ち。公開から2週間後に CTR で判定。until は12/14公開を前提にした仮の日付で、公開した日+14日に付け直す。"
+        },
+        {
+            "path": "/tools/fugenbyo-check/",
+            "until": "2026-12-28",
+            "reason": "CTR改修（title ほか・ブランチ ctr-1214・承認#1369 で公開待ち）の判定待ち。公開から2週間後に CTR で判定。until は12/14公開を前提にした仮の日付で、公開した日+14日に付け直す。"
         }
     ],
     "locks_removed": [
