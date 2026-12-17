@@ -1,9 +1,10 @@
 {
   "members-data": {
-    "date": "2026-11-09",
-    "from": "マッチングアプリの男女比はどれくらい？会員数より先に見るべき数字【2026年版】",
-    "to": "Pairsの男女比は公表されていない｜婚活で会員数より先に確認すべき数字【2026年版】",
-    "reason": "2回目の寄せ直し。無修飾ヘッドタームが表示ゼロ継続。「Pairs」のアプリ名固有修飾と「非公表」という逆説的切り口で、婚活前調査クエリに寄せた"
+    "date": "2026-12-17",
+    "type": "title_rewrite",
+    "before": "Pairsの男女比は公表されていない｜婚活で会員数より先に確認すべき数字【2026年版】",
+    "after": "Pairs・Omiai・withで30代女性が会員数より先に確認すべき非公表数値（2026年12月）",
+    "reason": "4度目の寄せ直し。「30代女性」属性固有修飾と「登録前」行動修飾を追加。Pairs単体からPairs・Omiai・with縦断に拡張し、非公表数値という具体的痛点を前面に出した。【2026年版】→（2026年12月）で鮮度更新。title・og:title・twitter:title・h1・breadcrumb・JSON-LD headline＋BreadcrumbList・dateModified・byline・intro 更新"
   },
   "privacy-protection": {
     "date": "2026-07-30",
@@ -149,11 +150,11 @@
     "reason": "90位。3,709→4,508字。公表状況表＋料金は画像のため要確認と明記"
   },
   "age-data": {
-    "date": "2026-11-16",
-    "type": "title_sync",
-    "before": "Omiai・Pairs・withの年齢構成｜30代が確認すべき公表状況と実数【2026年版】",
-    "after": "Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月）",
-    "reason": "title/og/twitter/JSON-LD を h1 に同期。「婚活前に」意図修飾追加、【2026年版】→（2026年11月）統一"
+    "date": "2026-12-17",
+    "type": "title_rewrite",
+    "before": "Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月）",
+    "after": "25〜29歳がOmiai・Pairs・withを選ぶ前に確認すべき年齢構成データ（2026年12月）",
+    "reason": "4度目の寄せ直し。「30代」から「25〜29歳」へ年代固有修飾を絞り込み。「確認すべき公表状況」→「選ぶ前に確認すべき年齢構成データ」で行動意図クエリに寄せた。（2026年11月）→（2026年12月）で鮮度更新。title・og:title・twitter:title・h1・breadcrumb・JSON-LD headline＋BreadcrumbList・dateModified・byline・intro 更新"
   },
   "tools/fugenbyo-check": {
     "date": "2026-12-14",

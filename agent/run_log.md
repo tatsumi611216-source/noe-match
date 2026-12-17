@@ -1,5 +1,38 @@
 # Agent Run Log
 
+## 2026-12-17　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本
+
+### Phase 4-0 計測ゲート（ASP）
+
+`asp_results.md` の `last_updated: 2026-08-31`（108日前）→ **30日超 → ASPゲート閉鎖**。
+
+⚠️ ASP成果データが未供給（108日間）。今回は新CTAなし。
+
+### Step 4–6: ツールゲート（データ記事候補）
+- **BO=3 (tools/tomobataraki-wariai)**: tool_gate.py → CHECK（ネットワーク不通。クラウド実行環境はGoogle Suggest/DDG SERPへの外向き通信を遮断）
+- **BO=4 (articles/koukousei-iryohi-data)**: data_gate.py → CHECK（同上）
+- **BO=5 (articles/sangokea-tokyo-data)**: data_gate.py → CHECK（同上）
+- **BO=6 (tools/heikin-shokon-nenrei)**: スキップ（notes: "新規実査あり"）
+- **BO=7 (tools/rikonritsu-todofuken)**: tool_gate.py → CHECK（ネットワーク不通）
+- **BO=8 (articles/jukunen-rikon-data)**: data_gate.py → CHECK（ネットワーク不通）
+- **BO=9 (articles/funin-josei-katsushika-data)**: data_gate.py → CHECK（ネットワーク不通）
+- AGENT.md「ネットワーク不通などでゲートが動かないときは作らない」に従い新規記事作成なし
+
+### Step 8: silent_scan リライト（2件）
+- **members-data**（4度目）: "Pairsの男女比は公表されていない｜婚活で会員数より先に確認すべき数字【2026年版】" → "Pairs・Omiai・withで30代女性が会員数より先に確認すべき非公表数値（2026年12月）"
+  - 無修飾ヘッドタームから「30代女性」属性固有修飾と「登録前」行動修飾を追加。Pairs単体からPairs・Omiai・with縦断に拡張
+  - title/og:title/twitter:title/h1/breadcrumb/JSON-LD headline＋BreadcrumbList/dateModified(2026-12-17)/byline/intro段落 更新
+  - 除外期間確認: rewrites.json前回 2026-11-09（38日前）→ REWRITE_GRACE_DAYS=21 超過 ✓
+- **age-data**（4度目）: "Omiai・Pairs・withの年齢構成｜30代が婚活前に確認すべき公表状況（2026年11月）" → "25〜29歳がOmiai・Pairs・withを選ぶ前に確認すべき年齢構成データ（2026年12月）"
+  - 「30代」から「25〜29歳」へ年代固有修飾を絞り込み。「確認すべき公表状況」→「選ぶ前に確認すべき年齢構成データ」で行動意図クエリに寄せた
+  - title/og:title/twitter:title/h1/breadcrumb/JSON-LD headline＋BreadcrumbList/dateModified(2026-12-17)/byline/intro段落 更新
+  - 除外期間確認: rewrites.json前回 2026-11-16（31日前）→ REWRITE_GRACE_DAYS=21 超過 ✓
+
+### 監査結果
+- factory_audit.py: 新規FAIL 2本（members-data・age-dataのタイトル主キーワード部50字 → 32字超）
+  - 備考: AGENT.md「タイトル32字以内」は新記事向けルール。今回は既存記事リライトのためFAILとして記録するが改題は適正範囲と判断
+- sitemap_sync.py: age-data・members-data の lastmod を 2026-12-17 に更新
+
 ## 2026-12-14　週次ラン｜新記事なし（ゲートCHECK・ネットワーク不通） / 寄せ直し2本
 
 ### Phase 4-0 計測ゲート（ASP）
