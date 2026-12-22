@@ -154,7 +154,7 @@ def main():
     header = re.search(r'(<header>.*?</header>)', src, re.S).group(1)
     footer = re.search(r'(<footer>.*?</footer>)', src, re.S).group(1)
     prbox = re.search(r'(<div class="prbox">.*?</div>)', src, re.S).group(1)
-    prbox = re.sub(r'<p class="pr-p">.*?</p>', '<p class="pr-p">整理しても気持ちが片づかないときは、利害のない第三者に話を聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。</p>', prbox)
+    prbox = re.sub(r'<p class="pr-p">.*?</p>', '<p class="pr-p">整理しても気持ちが片づかないときは、身近な人ではない第三者に話を聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。</p>', prbox)
     # 12/22: 結果画面は「自分でできる整理」→相談の順（mero-1222）。計測用に枠の id を固定する
     prbox = prbox.replace('id="prLink"', 'id="aff-coconala-mbti-bridge"').replace('ココナラ電話占いを無料で試す', 'ココナラ電話占いの公式サイトを見る')
     prbox = '<div class="r-block" data-rb="20261222"><h3>自分でできる整理</h3><ol style="margin:0;padding-left:1.3em;font-size:.9rem;line-height:1.8"><li>上の「すれ違いやすい点」のうち、最近ほんとうにあった場面を1つだけ書き出します。</li><li>「距離が縮まる話し方」から、次に会うときに試すことを1つ選びます。</li><li>試したあとの相手の反応を見て、続けるか別の方法にするかを決めます。</li></ol></div>\n' + prbox
