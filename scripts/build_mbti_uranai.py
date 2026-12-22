@@ -1,6 +1,9 @@
 # -*- coding: utf-8 -*-
 """16タイプ（MBTI）×星座の恋愛相性占いを生成する（2026-10-27）
 
+  【再生成しない】公開ページに後から足した LINE 登録枠・冒頭の PR・AFF-VIEW2・題名がこの生成元に無く、
+  流すと消える（2026-12-22 確認）。直すときは tools/mbti-aisho-uranai/index.html を直接編集する。
+
   python scripts/build_mbti_uranai.py
 
 tools/aisho-uranai/index.html の見た目（CSS・ヘッダー・フッター・PR枠）を流用して
@@ -151,7 +154,10 @@ def main():
     header = re.search(r'(<header>.*?</header>)', src, re.S).group(1)
     footer = re.search(r'(<footer>.*?</footer>)', src, re.S).group(1)
     prbox = re.search(r'(<div class="prbox">.*?</div>)', src, re.S).group(1)
-    prbox = re.sub(r'<p class="pr-p">.*?</p>', '<p class="pr-p">あの人の本当の気持ちや、二人のこれから。プロの占い師に電話で直接みてもらえます。</p>', prbox)
+    prbox = re.sub(r'<p class="pr-p">.*?</p>', '<p class="pr-p">整理しても気持ちが片づかないときは、利害のない第三者に話を聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。</p>', prbox)
+    # 12/22: 結果画面は「自分でできる整理」→相談の順（mero-1222）。計測用に枠の id を固定する
+    prbox = prbox.replace('id="prLink"', 'id="aff-coconala-mbti-bridge"').replace('ココナラ電話占いを無料で試す', 'ココナラ電話占いの公式サイトを見る')
+    prbox = '<div class="r-block" data-rb="20261222"><h3>自分でできる整理</h3><ol style="margin:0;padding-left:1.3em;font-size:.9rem;line-height:1.8"><li>上の「すれ違いやすい点」のうち、最近ほんとうにあった場面を1つだけ書き出します。</li><li>「距離が縮まる話し方」から、次に会うときに試すことを1つ選びます。</li><li>試したあとの相手の反応を見て、続けるか別の方法にするかを決めます。</li></ol></div>\n' + prbox
 
     type_rows = ''.join(f'<tr><td>{t}</td><td style="text-align:left">{nick}</td></tr>' for t, (nick, _) in TYPES.items())
     pair_list = ''.join(f'<li><strong>{p["name"]}</strong>——{p["trend"].split("。")[0]}。</li>' for p in PAIR.values())
@@ -264,7 +270,7 @@ function setShare(score,name){
 }
 $('shareX').addEventListener('click',function(){track('uranai_share',{tool:SLUG,result:lastResult});});
 $('shareCopy').addEventListener('click',function(){var b=$('shareCopy');try{navigator.clipboard.writeText(PAGE_URL).then(function(){b.textContent='コピーしました';setTimeout(function(){b.textContent='リンクをコピー';},1800);});}catch(e){}track('uranai_share',{tool:SLUG,result:lastResult});});
-$('prLink').addEventListener('click',function(){track('uranai_pr_click',{tool:SLUG,result:lastResult});});
+$('aff-coconala-mbti-bridge').addEventListener('click',function(){track('uranai_pr_click',{tool:SLUG,result:lastResult});});
 // 年齢はこのブラウザ内で計算するだけ（送信・保存しない）。18歳未満なら広告枠を出さない
 function isMinor(dt){var n=new Date(),age=n.getFullYear()-dt.y;if(n.getMonth()+1<dt.m||(n.getMonth()+1===dt.m&&n.getDate()<dt.d))age--;return age<18;}
 function showRes(a,b){var box=document.querySelector('.prbox');if(box){var mn=isMinor(a)||isMinor(b);box.hidden=mn;box.style.display=mn?'none':'';}

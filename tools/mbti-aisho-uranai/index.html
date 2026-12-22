@@ -223,12 +223,13 @@ article a{overflow-wrap:anywhere;word-break:break-word}
 <a class="share-btn x" id="shareX" href="#" target="_blank" rel="noopener">X でポスト</a>
 <button class="share-btn copy" id="shareCopy" type="button">リンクをコピー</button>
 </div></div>
+<div class="r-block" data-rb="20261222"><h3>自分でできる整理</h3><ol style="margin:0;padding-left:1.3em;font-size:.9rem;line-height:1.8"><li>上の「すれ違いやすい点」のうち、最近ほんとうにあった場面を1つだけ書き出します。</li><li>「距離が縮まる話し方」から、次に会うときに試すことを1つ選びます。</li><li>試したあとの相手の反応を見て、続けるか別の方法にするかを決めます。</li></ol></div>
 <div class="prbox">
 <p class="pr-h" style="font-size:10px;font-weight:400;color:#a0a4a9;margin:0 0 4px">PR</p>
-<p class="pr-p">あの人の本当の気持ちや、二人のこれから。プロの占い師に電話で直接みてもらえます。</p>
+<p class="pr-p">整理しても気持ちが片づかないときは、利害のない第三者に話を聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。</p>
 
 <p class="pr-free">初回登録で3,000円分無料（最大30分）</p>
-<a class="pr-btn" id="prLink" href="https://px.a8.net/svt/ejp?a8mat=4B8BWW+FJNJQI+2PEO+C28PU" rel="nofollow sponsored noopener" target="_blank">ココナラ電話占いを無料で試す</a>
+<a class="pr-btn" id="aff-coconala-mbti-bridge" href="https://px.a8.net/svt/ejp?a8mat=4B8BWW+FJNJQI+2PEO+C28PU" rel="nofollow sponsored noopener" target="_blank">ココナラ電話占いの公式サイトを見る</a>
 <p class="pr-n">※無料分は新規登録時の特典です。条件は公式サイトでご確認ください。</p>
 </div>
 <div class="line-cta" style="margin:22px 0;padding:22px 18px;background:#f7f5f2;border:1px solid #e3ddd3;text-align:center;">
@@ -304,7 +305,7 @@ function setShare(score,name){
 }
 $('shareX').addEventListener('click',function(){track('uranai_share',{tool:SLUG,result:lastResult});});
 $('shareCopy').addEventListener('click',function(){var b=$('shareCopy');try{navigator.clipboard.writeText(PAGE_URL).then(function(){b.textContent='コピーしました';setTimeout(function(){b.textContent='リンクをコピー';},1800);});}catch(e){}track('uranai_share',{tool:SLUG,result:lastResult});});
-$('prLink').addEventListener('click',function(){track('uranai_pr_click',{tool:SLUG,result:lastResult});});
+$('aff-coconala-mbti-bridge').addEventListener('click',function(){track('uranai_pr_click',{tool:SLUG,result:lastResult});});
 // 年齢はこのブラウザ内で計算するだけ（送信・保存しない）。18歳未満なら広告枠を出さない
 function isMinor(dt){var n=new Date(),age=n.getFullYear()-dt.y;if(n.getMonth()+1<dt.m||(n.getMonth()+1===dt.m&&n.getDate()<dt.d))age--;return age<18;}
 function showRes(a,b){var box=document.querySelector('.prbox');if(box){var mn=isMinor(a)||isMinor(b);box.hidden=mn;box.style.display=mn?'none':'';}
@@ -338,5 +339,8 @@ $('run').addEventListener('click',function(){
 });
 })();
 </script>
+<!-- AFF-VIEW2 -->
+<script>(function(){var h=location.hostname,ok=(h==='www.noe-match.com'||h==='noe-match.com');try{var m=/[?&]noe_qa=(0|1)/.exec(location.search);if(m)localStorage.setItem('noe_qa',m[1]);if(localStorage.getItem('noe_qa')==='1')ok=false;}catch(e){}var MAP={'4B8B4Q+5CWKMY+3RK+2TBJQA':'aff-oisix','4B88SU+EGYEYI+5SFC+BX3J6':'aff-bachelor'};function nm(id){return id.slice(4).replace(/-/g,'_');}function send(n,arr){(window[arr]=window[arr]||[]).push(n);if(ok){try{gtag('event',n);}catch(e){}}}var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io.unobserve(x.target);send('affv_'+nm(x.target.getAttribute('data-aff')),'__affv');});},{threshold:[0.5]}):null;function arm(a){if(a.getAttribute('data-affv2'))return;a.setAttribute('data-affv2','1');if(!a.id){var m=/a8mat=([^&]+)/.exec(a.href)||[],k=m[1]||'',id=MAP[k]||('aff-'+((k.split('+')[1]||'x').toLowerCase())),base=id,i=2;while(document.getElementById(id))id=base+'-'+(i++);a.id=id;}var b=a.closest('div,section,aside');if(!b||b.getElementsByTagName('a').length>2)b=a;if(io&&!a.closest('[data-aff]')){b.setAttribute('data-aff',a.id);io.observe(b);}a.addEventListener('click',function(){var n='affc_'+nm(a.id),s=false;try{if(sessionStorage.getItem(n))s=true;else sessionStorage.setItem(n,'1');}catch(e){}if(!s)send(n,'__affc');},true);}function scan(r){var as=(r||document).querySelectorAll('a[rel~="sponsored"]');for(var i=0;i<as.length;i++){if(/(px\.a8\.net|t\.afi-b\.com)/.test(as[i].href))arm(as[i]);}}scan();if('MutationObserver' in window)new MutationObserver(function(){scan();}).observe(document.body,{childList:true,subtree:true});})();</script>
+<!-- /AFF-VIEW2 -->
 </body>
 </html>
