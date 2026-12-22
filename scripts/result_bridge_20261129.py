@@ -19,7 +19,7 @@ CSS = """.rb-self{background:var(--bg);border:1px solid var(--border);border-rad
 .rb-pr .rb-n{font-size:.72rem;color:#8a8f95;margin:10px 0 0}
 """
 
-PR_BODY = '家族や友人には話しにくいことを、利害のない第三者に聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。'
+PR_BODY = '家族や友人には話しにくいことを、身近な人ではない第三者に聞いてもらう方法もあります。ココナラ電話占いでは、占い師ごとの1分あたりの鑑定料を見比べてから選べます。'
 
 T = {
  'saigenbyo-check': dict(
