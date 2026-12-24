@@ -1612,3 +1612,10 @@ GA4を入れて分かった「データ記事の流入の49%はAI経由・GSCに
 - AGENT.md「ゲートが動かないときは作らない」に従い、新規ツール・データ記事は作らず。キューは変更なし
 - 他の pending: BO=4/5/9 も同じ理由で未測定、BO=6 は「新規実査あり」、BO=7/8 は not_before 通過済みだがゲート不通
 - 人への依頼: 環境の network allowlist に suggestqueries.google.com・lite.duckduckgo.com・aramakijake.jp を追加するか、人がゲートを実行して結果を貼る。10/19 週から3回連続でゲート不通
+
+## 2026-12-24 週次実行（木曜便）
+
+- 候補: BO=3 tools/tomobataraki-wariai。tool_gate.py「共働き 割合」「共働き世帯 推移」→ 両方 CHECK（suggestqueries.google.com / lite.duckduckgo.com / aramakijake.jp が proxy で403）。12/21 と同じ原因
+- AGENT.md「ゲートが動かないときは作らない」に従い、新規ツール・データ記事・note下書きは作らず。キュー・sitemap・一覧は変更なし
+- 10/19 週から4回連続でゲート不通。人への依頼: 環境の network allowlist に上記3ホストを追加するか、人がゲートを実行して結果を貼る
+- ⚠️ ASP成果データ未供給（last_updated 2026-08-31）。新CTAなし
