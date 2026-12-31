@@ -1618,3 +1618,10 @@ GA4を入れて分かった「データ記事の流入の49%はAI経由・GSCに
 - 候補: BO=3 tools/tomobataraki-wariai。tool_gate.py「共働き 割合」「共働き世帯 推移」→ 両方 CHECK（suggestqueries.google.com / lite.duckduckgo.com / aramakijake.jp が agent proxy で 403）
 - 「ゲートが動かないときは作らない」に従い新規制作なし。キュー変更なし。4回連続（10/19・12/21・12/28ほか）でゲート不通
 - 人への依頼: network allowlist に上記3ホストを追加、または人がゲートを実行して結果を貼る
+
+## 2026-12-31 週次実行（Phase 1）
+
+- 候補: BO=3 tools/tomobataraki-wariai。tool_gate.py「共働き 割合」「共働き世帯 推移」→ 両方 CHECK（suggestqueries.google.com / lite.duckduckgo.com / aramakijake.jp が agent proxy で 403）
+- 「ゲートが動かないときは作らない」に従い新規ツール・データ記事は作らず。キュー変更なし。5回連続でゲート不通（10/19・12/21・12/28・12/31ほか）
+- BO=4/5/9 も同じゲートに依存、BO=6 は「新規実査あり」、BO=7/8 は同じ理由で未測定
+- 人への依頼: 環境の network allowlist に上記3ホストを追加、または人がゲートを実行して結果を貼る（これが解消しない限り工場は止まったまま）
